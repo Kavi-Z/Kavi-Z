@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Kavindu Sanjitha</h1>
-<h3 align="center">Full Stack Developer · AI/ML Builder · Blockchain Enthusiast</h3>
+<h3 align="center">Engineer · AI/ML Builder · Blockchain Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Full+Stack+Developer;Building+AI+Agents+%26+RAG+Systems;Exploring+Web3+%26+Smart+Contracts" alt="Typing SVG" />
@@ -8,10 +8,10 @@
 ---
 
 ### 🚀 About Me
-- 🔭 I'm currently working on **[Project Name](https://github.com/YOUR_USERNAME/project)**
-- 🤖 Building with **Gemini APIs, RAG pipelines, multi-agent systems and MCPs**
+- 🔭 I'm currently working on **AISLE- AI Powered Wedding Planner(https://github.com/Kavi-Z/AISL_multi_agent)**
+- 🤖 Building with **LLMs, RAG pipelines, multi-agent systems and MCPs**
 - ⛓️ Exploring **smart contracts and decentralized apps**
-- 📫 How to reach me: **your.email@example.com**
+- 📫 How to reach me: **kavindusanga1331@gmail.com**
 
 ---
 
@@ -53,8 +53,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kavi-Z&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kavi-Z&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
